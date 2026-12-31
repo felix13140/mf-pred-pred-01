@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/predicted-predictions-week-01/felix13140/mf-pred-pred-01/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
 [![reward](https://make.fun/badge/predicted-predictions-week-01/felix13140/mf-pred-pred-01/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
 
-Harbor Close copies the bind receipt for the prediction-market paper race and runs a live bot outside the sandbox.
+Harbor Close copies its bind receipt for the prediction-market paper race and runs the live bot outside the sandbox.
 
 ## Run it
 

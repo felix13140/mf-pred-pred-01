@@ -5,7 +5,7 @@ const BOT_DIR = process.env.MAKEFUN_BOT_DIR ?? "/bot";
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
-// copy the word-for-word bind receipt the race scores
+// copy Harbor Close's bind receipt, unchanged, for the race score
 try {
   copyFileSync(join(BOT_DIR, "PREDICTED.json"), join(OUTPUT_DIR, "PREDICTED.json"));
 } catch (err) {
